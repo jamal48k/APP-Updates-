@@ -1,7 +1,7 @@
 {
-  "latest_version": "1.0.0",
-  "version_code": 1,
-  "apk_url": "",
+  "latest_version": "2.0.0",
+  "version_code": 2,
+  "apk_url": "https://github.com/jamal48k/APP-Updates-/releases/download/V2.0.0/2.apk",
   "mandatory": false,
-  "notes": "Initial release"
+  "notes": "security patches and auto update ADDED"
 }
